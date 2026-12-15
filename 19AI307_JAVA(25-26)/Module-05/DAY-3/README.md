@@ -17,6 +17,7 @@ To write a Java program to write a string into a text file named output.txt.
 ## PROGRAM:
  ```
 /*
+Program to implement file writing using Java
 Developed by: JUDE TARUN
 RegisterNumber: 212224040144
 */
